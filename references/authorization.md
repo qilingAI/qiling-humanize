@@ -10,7 +10,7 @@
 
 ## HTTP 契约
 
-基础地址固定为 `https://toolsoul.daniu7.cn`。下面两个接口无需 API Key，不带 `x-api-key`。
+基础地址固定为 `https://daniu7.cn`。下面两个接口无需 API Key，不带 `x-api-key`。
 
 ### 创建授权请求
 

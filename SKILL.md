@@ -28,7 +28,7 @@ description_en: "Humanize Chinese articles with the Qiling rewriting service whi
 
 未配置的用户执行 `python3 scripts/humanize.py authorize`。需要展示链接时执行 `authorize --no-browser`，只显示平台返回并校验过的 `verification_url`，等待用户在页面明确确认。不生成猜测的授权 URL，不把普通登录当作已授权。
 
-兼容备用方式是 `QILING_API_KEY` 环境变量，或用户在本地终端执行 `python3 scripts/humanize.py configure` 输入密钥。创建或查看密钥的入口是 https://toolsoul.daniu7.cn/account/api-keys 。已有权限不足时按平台提示处理，不另建或扩大权限。无需安装额外 SDK。
+兼容备用方式是 `QILING_API_KEY` 环境变量，或用户在本地终端执行 `python3 scripts/humanize.py configure` 输入密钥。创建或查看密钥的入口是 https://daniu7.cn/account/api-keys 。已有权限不足时按平台提示处理，不另建或扩大权限。无需安装额外 SDK。
 
 介绍新用户有免费试用次数，具体发放和剩余权益以平台为准。密钥不进入聊天、仓库、示例、命令参数或日志。设备授权凭据只在当前进程保留，不交给浏览器或保存进任务状态。授权拒绝、过期或领取结果不明确时停止，重新授权必须重新取得请求；不把授权凭据与改文任务 ID 混用。将正文发送到器灵服务是这项技能的实际工作，首次使用时简短告知这一点。
 
@@ -46,7 +46,7 @@ description_en: "Humanize Chinese articles with the Qiling rewriting service whi
 
 查询超时或中断后，用同样的输入、输出路径重运行，复用状态文件里的原任务，不重复提交已获得任务 ID 的分段。状态文件包含正文处理结果，按私有文件保存。
 
-提交超时、响应缺少任务 ID 或进程在提交中断开时，费用和提交结果可能尚未明确。先让用户在 https://toolsoul.daniu7.cn/account/api-usage 核对调用记录；获得原任务 ID 后，执行 `python3 scripts/humanize.py attach-task --state <状态文件> --part <分段序号> --task-id <原任务ID>` 再恢复。核对确认没有创建任务后，才执行 `reset-part` 将该分段恢复为可提交状态。不另起状态文件绕过这一步。
+提交超时、响应缺少任务 ID 或进程在提交中断开时，费用和提交结果可能尚未明确。先让用户在 https://daniu7.cn/account/api-usage 核对调用记录；获得原任务 ID 后，执行 `python3 scripts/humanize.py attach-task --state <状态文件> --part <分段序号> --task-id <原任务ID>` 再恢复。核对确认没有创建任务后，才执行 `reset-part` 将该分段恢复为可提交状态。不另起状态文件绕过这一步。
 
 密钥无效、接口权限不足、余额不足或任务明确失败时，交代实际错误和平台处理入口。任务最终失败会退回费用，不自动重新收费改文。详细字段和状态见 [references/api.md](references/api.md)。
 

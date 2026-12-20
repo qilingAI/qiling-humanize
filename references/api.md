@@ -1,8 +1,8 @@
 # 已发布的去 AI 接口
 
-来源：[器灵在线调用文档](https://toolsoul.daniu7.cn/account/api-docs?endpoint=remove_ai)，2026-10-14 通过已登录页面核对。此技能使用下面的已发布接口，不依赖本地开发分支里的新版 SDK 或 `/open/balance`、`/open/logs`、`/open/usage`。
+来源：[器灵在线调用文档](https://daniu7.cn/account/api-docs?endpoint=remove_ai)，2026-10-14 通过已登录页面核对。此技能使用下面的已发布接口，不依赖本地开发分支里的新版 SDK 或 `/open/balance`、`/open/logs`、`/open/usage`。
 
-服务地址：`https://toolsoul.daniu7.cn`。请求头：`x-api-key: <用户 API Key>`，JSON 请求同时带 `Content-Type: application/json`。凭据是用户 Key，不是软件授权码或网页登录 Token。
+服务地址：`https://daniu7.cn`。请求头：`x-api-key: <用户 API Key>`，JSON 请求同时带 `Content-Type: application/json`。凭据是用户 Key，不是软件授权码或网页登录 Token。
 
 ## 提交
 
@@ -44,7 +44,7 @@
 
 `queued` / `processing` 继续查询；`completed` 读取 `text`；`failed` 读取 `message` 和 `error_code`，最终失败自动退费。
 
-拿到任务 ID 后只查询原任务。提交超时且未获得 ID，先到[用量页](https://toolsoul.daniu7.cn/account/api-usage)核对，避免重复计费。
+拿到任务 ID 后只查询原任务。提交超时且未获得 ID，先到[用量页](https://daniu7.cn/account/api-usage)核对，避免重复计费。
 
 ## 错误
 

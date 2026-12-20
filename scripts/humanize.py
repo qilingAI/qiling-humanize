@@ -18,7 +18,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, unquote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-BASE_URL = "https://toolsoul.daniu7.cn"
+BASE_URL = "https://daniu7.cn"
 MAX_CHARS = 2000
 KEY_FILE = Path.home() / ".config/qiling-humanize/credentials.json"
 

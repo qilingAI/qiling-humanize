@@ -171,7 +171,7 @@ class HumanizeTests(unittest.TestCase):
             opener.return_value.open.return_value = response
             self.assertEqual(client.request("POST", "/api/v1/open/remove-ai", KEY, {"text": "中文"}), {"task_id": "a"})
             req = opener.return_value.open.call_args.args[0]
-            self.assertEqual(req.full_url, "https://toolsoul.daniu7.cn/api/v1/open/remove-ai")
+            self.assertEqual(req.full_url, "https://daniu7.cn/api/v1/open/remove-ai")
             self.assertEqual(req.get_header("X-api-key"), KEY)
             self.assertEqual(json.loads(req.data.decode("utf-8")), {"text": "中文"})
         with self.assertRaises(client.RemoteError):
